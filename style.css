@@ -10,3 +10,14 @@
 body {
 	font-family: 'Noto Sans', sans-serif;
 }
+
+/* Keep code in the self-hosted face: a bare <code> would fall back to a system monospace font. */
+code, pre {
+	font-family: inherit;
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+}
+
+.verify {
+	max-width: 48em;
+}
