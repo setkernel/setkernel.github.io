@@ -6,7 +6,23 @@
 </head>
 <body>
 	<center><h1>Get Set Kernel Root CA <a href="SetKernel.pem">here</a></h1></center>
+	<center>
+		<section class="verify">
+			<h2>Check the certificate before you trust it</h2>
+			<dl>
+				<dt>Subject</dt>
+				<dd>C=IN, ST=India, O=Set Kernel, OU=Certificate Authority, CN=Set Kernel Root CA</dd>
+				<dt>Expires</dt>
+				<dd>2037-01-18 13:30:22 UTC</dd>
+				<dt>SHA-256 fingerprint</dt>
+				<dd><code>1F:4F:C3:25:AD:4B:53:83:6B:8D:7C:AD:EA:F6:49:A2:5C:C2:E4:F9:0D:4E:CC:ED:CC:E8:D4:35:0B:5A:FA:4F</code></dd>
+			</dl>
+			<p>Run this on the downloaded file. It must print the same fingerprint:</p>
+			<pre><code>openssl x509 -in SetKernel.pem -noout -fingerprint -sha256</code></pre>
+			<p>If it differs, do not install the file. Tell Set Kernel.</p>
+		</section>
+	</center>
 	<center><h2>Back to <a href="https://setkernel.com">Set Kernel</a></h2></center>
-	
+
 </body>
 </html>
