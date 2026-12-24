@@ -1,12 +1,15 @@
 <!DOCTYPE html>
-<html lang="en_US" xmlns="http://www.w3.org/1999/xhtml">
+<html lang="en">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Download the Set Kernel Root CA certificate to trust Set Kernel services.">
 <title>Set Kernel</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-	<center><h1>Get Set Kernel Root CA <a href="SetKernel.pem">here</a></h1></center>
-	<center>
+	<main>
+		<h1><a href="SetKernel.pem">Download the Set Kernel Root CA certificate</a></h1>
 		<section class="verify">
 			<h2>Check the certificate before you trust it</h2>
 			<dl>
@@ -21,8 +24,7 @@
 			<pre><code>openssl x509 -in SetKernel.pem -noout -fingerprint -sha256</code></pre>
 			<p>If it differs, do not install the file. Tell Set Kernel.</p>
 		</section>
-	</center>
-	<center><h2>Back to <a href="https://setkernel.com">Set Kernel</a></h2></center>
-
+		<h2>Back to <a href="https://setkernel.com">Set Kernel</a></h2>
+	</main>
 </body>
 </html>

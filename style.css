@@ -9,6 +9,10 @@
 
 body {
 	font-family: 'Noto Sans', sans-serif;
+	margin: 0;
+	padding: 1rem;
+	text-align: center;
+	overflow-wrap: break-word;
 }
 
 /* Keep code in the self-hosted face: a bare <code> would fall back to a system monospace font. */
@@ -20,4 +24,5 @@ code, pre {
 
 .verify {
 	max-width: 48em;
+	margin: 0 auto;
 }
