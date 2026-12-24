@@ -24,6 +24,28 @@
 			<pre><code>openssl x509 -in SetKernel.pem -noout -fingerprint -sha256</code></pre>
 			<p>If it differs, do not install the file. Tell Set Kernel.</p>
 		</section>
+		<section class="install">
+			<h2>Install it as a trusted root</h2>
+			<p>Run each command from the folder that holds the downloaded <code>SetKernel.pem</code>.</p>
+			<h3>macOS</h3>
+			<p>For every user on the Mac, add it to the System Keychain and trust it:</p>
+			<pre><code>sudo security add-trusted-cert -d -r trustRoot -k /Library/Keychains/System.keychain SetKernel.pem</code></pre>
+			<p>Or open it in Keychain Access, put it in the System keychain, open it and set <em>When using this certificate</em> to <em>Always Trust</em>.</p>
+			<h3>Windows</h3>
+			<p>For every user on the PC, in a Command Prompt opened with <em>Run as administrator</em>:</p>
+			<pre><code>certutil -addstore -f Root SetKernel.pem</code></pre>
+			<p>For your user only, open <code>certmgr.msc</code>, right-click <em>Trusted Root Certification Authorities</em>, choose <em>All Tasks</em>, then <em>Import</em>, and pick the file (set the file type to <em>All Files</em> to see it).</p>
+			<h3>Debian and Ubuntu</h3>
+			<p>The file must end in <code>.crt</code> in this folder, or it is skipped:</p>
+			<pre><code>sudo cp SetKernel.pem /usr/local/share/ca-certificates/SetKernel.crt
+sudo update-ca-certificates</code></pre>
+			<p>It should print <code>1 added</code>.</p>
+			<h3>Fedora and RHEL</h3>
+			<pre><code>sudo cp SetKernel.pem /etc/pki/ca-trust/source/anchors/SetKernel.pem
+sudo update-ca-trust</code></pre>
+			<h3>Firefox</h3>
+			<p>Firefox keeps its own list. Open <em>Settings</em>, then <em>Privacy &amp; Security</em>, then <em>View Certificates</em>. On the <em>Authorities</em> tab choose <em>Import</em>, pick the file and tick <em>Trust this CA to identify websites</em>.</p>
+		</section>
 		<h2>Back to <a href="https://setkernel.com">Set Kernel</a></h2>
 	</main>
 </body>

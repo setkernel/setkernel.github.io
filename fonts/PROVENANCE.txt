@@ -1,3 +1,10 @@
+noto-sans-latin-400-normal.woff2
+  Family:  Noto Sans (Google Fonts, ofl/notosans), weight 400, normal, latin subset
+  Source:  npm @fontsource/noto-sans@5.3.0, files/noto-sans-latin-400-normal.woff2
+           (tarball integrity sha512-fBCog2PY7DiVVTEEqtI/Qdinx/knobHYfoGpjFXdfBX5RoJaBp1Prw2G75p0OIsdlMZg3cLo0c+YbIUYOxnQJw==)
+  sha256:  09aee8065d25508f23a4c3d92cd777ac869c52d93fd868a88f025d888a7937d6
+  Licence: SIL Open Font License 1.1, see OFL.txt (the package's LICENSE file)
+
 noto-sans-latin-700-normal.woff2
   Family:  Noto Sans (Google Fonts, ofl/notosans), weight 700, normal, latin subset
   Source:  npm @fontsource/noto-sans@5.3.0, files/noto-sans-latin-700-normal.woff2
